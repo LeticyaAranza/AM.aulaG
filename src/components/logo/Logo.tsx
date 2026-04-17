@@ -6,10 +6,10 @@ const LOGO_IMG = require('../../../assets/senha.png');
 
 export function logo() {
   return (
-    <View style={styles.container}>
+    <View>
 
-    <Text>Gerador de Senha</Text>
-    <Image source ={LOGO_IMG} />
+        <Text style={styles.titulo} >Gerador de Senha</Text>
+        <Image style={styles.imagem} source ={LOGO_IMG} />
 
     </View>
   );
